@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CSS Art — Build &amp; Serve a Donut</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+    <div class="page-title">
+        <h1>Donut Panic: Choose Your Toppings Wisely 🍩</h1>
+        <p>(no donuts were harmed... yet)</p>
+    </div>
+
+    <div class="kitchen">
+
+        <aside class="menu">
+            <h2>Topping Bar</h2>
+            <p>Build your donut, then serve it up.</p>
+
+            <fieldset class="menu-group">
+                <legend class="menu-label">Glaze</legend>
+                <input type="radio" name="glaze" id="glaze-strawberry" class="visually-hidden" checked>
+                <label for="glaze-strawberry" class="menu-item">Strawberry</label>
+                <input type="radio" name="glaze" id="glaze-chocolate" class="visually-hidden">
+                <label for="glaze-chocolate" class="menu-item">Chocolate</label>
+                <input type="radio" name="glaze" id="glaze-vanilla" class="visually-hidden">
+                <label for="glaze-vanilla" class="menu-item">Vanilla</label>
+            </fieldset>
+
+            <fieldset class="menu-group">
+                <legend class="menu-label">Toppings</legend>
+                <input type="checkbox" id="topping-sprinkles" class="visually-hidden">
+                <label for="topping-sprinkles" class="menu-item toggle">Sprinkles</label>
+                <input type="checkbox" id="topping-drizzle" class="visually-hidden">
+                <label for="topping-drizzle" class="menu-item toggle">Extra Drizzle</label>
+                <input type="checkbox" id="topping-sugar" class="visually-hidden">
+                <label for="topping-sugar" class="menu-item toggle">Powdered Sugar</label>
+            </fieldset>
+
+            <input type="checkbox" id="serve" class="visually-hidden">
+            <label for="serve" class="serve-btn">
+                <span class="idle">Serve the Donut</span>
+                <span class="served">Served! Enjoy 🎉</span>
+            </label>
+        </aside>
+
+        <div class="stage">
+            <div class="glow"></div>
+            <div class="prep-ring"><span>prep station</span></div>
+
+            <div class="plate">
+                <div class="puddle"></div>
+
+                <span class="plate-sprinkle"
+                    style="--t:22%; --l:14%; --r:-20deg; --c:#4FB6E8; animation-delay:1.55s;"></span>
+                <span class="plate-sprinkle"
+                    style="--t:70%; --l:10%; --r:35deg;  --c:#FF6F91; animation-delay:1.62s;"></span>
+                <span class="plate-sprinkle"
+                    style="--t:18%; --l:80%; --r:-10deg; --c:#FFF176; animation-delay:1.68s;"></span>
+                <span class="plate-sprinkle"
+                    style="--t:72%; --l:88%; --r:50deg;  --c:#6FCF97; animation-delay:1.75s;"></span>
+
+                <div class="plate-drizzle" style="--t:45%; --l:6%;  --r:18deg;  animation-delay:1.58s;"></div>
+                <div class="plate-drizzle" style="--t:50%; --l:78%; --r:-22deg; animation-delay:1.7s;"></div>
+            </div>
+
+            <div class="crumb crumb--a"></div>
+            <div class="crumb crumb--b"></div>
+            <div class="crumb crumb--c"></div>
+
+            <div class="donut">
+                <div class="donut-shadow">
+                    <div class="donut-base"></div>
+
+                    <div class="ring-clip">
+                        <div class="donut-glaze"></div>
+                        <div class="sugar"></div>
+
+                        <div class="drizzle" style="--l:4%;  --r:12deg;"></div>
+                        <div class="drizzle" style="--l:14%; --r:-8deg;"></div>
+                        <div class="drizzle" style="--l:24%; --r:15deg;"></div>
+                        <div class="drizzle" style="--l:34%; --r:-11deg;"></div>
+                        <div class="drizzle" style="--l:44%; --r:10deg;"></div>
+                        <div class="drizzle" style="--l:54%; --r:-14deg;"></div>
+                        <div class="drizzle" style="--l:64%; --r:9deg;"></div>
+                        <div class="drizzle" style="--l:74%; --r:-9deg;"></div>
+                        <div class="drizzle" style="--l:84%; --r:13deg;"></div>
+                        <div class="drizzle" style="--l:94%; --r:-12deg;"></div>
+
+                        <span class="sprinkle" style="--t:50.0%; --l:74.0%; --r:35deg; --c:#FFB84C;"></span>
+                        <span class="sprinkle" style="--t:58.5%; --l:81.9%; --r:57deg; --c:#4FB6E8;"></span>
+                        <span class="sprinkle" style="--t:70.5%; --l:85.5%; --r:79deg; --c:#6FCF97;"></span>
+                        <span class="sprinkle" style="--t:67.0%; --l:67.0%; --r:101deg; --c:#B983FF;"></span>
+                        <span class="sprinkle" style="--t:78.6%; --l:66.5%; --r:123deg; --c:#FF6F91;"></span>
+                        <span class="sprinkle" style="--t:89.6%; --l:60.6%; --r:110deg; --c:#FFF176;"></span>
+                        <span class="sprinkle" style="--t:74.0%; --l:50.0%; --r:132deg; --c:#FFB84C;"></span>
+                        <span class="sprinkle" style="--t:81.9%; --l:41.5%; --r:154deg; --c:#4FB6E8;"></span>
+                        <span class="sprinkle" style="--t:85.5%; --l:29.5%; --r:176deg; --c:#6FCF97;"></span>
+                        <span class="sprinkle" style="--t:67.0%; --l:33.0%; --r:-162deg; --c:#B983FF;"></span>
+                        <span class="sprinkle" style="--t:66.5%; --l:21.4%; --r:-175deg; --c:#FF6F91;"></span>
+                        <span class="sprinkle" style="--t:60.6%; --l:10.4%; --r:-153deg; --c:#FFF176;"></span>
+                        <span class="sprinkle" style="--t:50.0%; --l:26.0%; --r:-131deg; --c:#FFB84C;"></span>
+                        <span class="sprinkle" style="--t:41.5%; --l:18.1%; --r:-109deg; --c:#4FB6E8;"></span>
+                        <span class="sprinkle" style="--t:29.5%; --l:14.5%; --r:-87deg; --c:#6FCF97;"></span>
+                        <span class="sprinkle" style="--t:33.0%; --l:33.0%; --r:-100deg; --c:#B983FF;"></span>
+                        <span class="sprinkle" style="--t:21.4%; --l:33.5%; --r:-78deg; --c:#FF6F91;"></span>
+                        <span class="sprinkle" style="--t:10.4%; --l:39.4%; --r:-56deg; --c:#FFF176;"></span>
+                        <span class="sprinkle" style="--t:26.0%; --l:50.0%; --r:-34deg; --c:#FFB84C;"></span>
+                        <span class="sprinkle" style="--t:18.1%; --l:58.5%; --r:-12deg; --c:#4FB6E8;"></span>
+                        <span class="sprinkle" style="--t:14.5%; --l:70.5%; --r:-25deg; --c:#6FCF97;"></span>
+                        <span class="sprinkle" style="--t:33.0%; --l:67.0%; --r:-3deg; --c:#B983FF;"></span>
+                        <span class="sprinkle" style="--t:33.5%; --l:78.6%; --r:19deg; --c:#FF6F91;"></span>
+                        <span class="sprinkle" style="--t:39.4%; --l:89.6%; --r:41deg; --c:#FFF176;"></span>
+
+                        <div class="shine"></div>
+                    </div>
+
+                    <div class="donut-hole"></div>
+                </div>
+
+            </div>
+
+            <div class="tag">
+                <p>Enjoy Your Donut 🍩</p>
+            </div>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
